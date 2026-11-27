@@ -1,0 +1,26 @@
+company_name,domain,country_code,industry,employee_count,contact_email,contact_name,job_title,lead_source
+Tacto,https://www.tacto.ai/,DE,Industrial Procurement SaaS,120,security-lead@tacto.ai,Lukas Weber,Head of Information Security,outbound_list
+Parloa,parloa.com,DE,Conversational AI SaaS,240,vp-sales@parloa.com,Hannah Becker,VP of Engineering,inbound_demo
+Rasa,https://rasa.com/enterprise,DE,Conversational AI Platform,160,cto@rasa.com,Jonas Richter,CTO,conference_berlin
+Spryker,www.spryker.com,DE,B2B Commerce SaaS,420,infosec@spryker.com,Miriam Hoffmann,CISO,partner_referral
+Forto,forto.com,DE,Supply Chain Tech,550,compliance@forto.com,Felix Wagner,Head of Compliance,outbound_list
+Solaris,https://solarisgroup.com/en,DE,Embedded FinTech,650,risk@solarisgroup.com,Katharina Braun,VP Risk & Compliance,inbound_webinar
+Agile Robots,agile-robots.com,DE,Industrial & Automotive Robotics,900,it-security@agile-robots.com,Tobias Klein,Director of IT Security,hannover_messe
+Personio,https://www.personio.com,DE,HR SaaS,1800,security@personio.com,Stefan Bauer,VP Security,benchmark_control
+Celonis,celonis.com,DE,Process Mining SaaS,3000,trust@celonis.com,Anna Schulz,Chief Trust Officer,benchmark_control
+Contentful,https://contentful.com/,DE,Headless CMS SaaS,800,privacy@contentful.com,Markus Lange,DPO & Security Lead,inbound_webinar
+Yokoy,yokoy.ai,CH,FinTech Spend Management,250,ciso@yokoy.ai,Elena Keller,Head of Security & Privacy,outbound_list
+Wayve,https://wayve.ai,GB,Automotive Autonomous AI,320,infosec@wayve.ai,Oliver Grant,VP Engineering,oem_ecosystem
+Partly,www.partly.com,GB,Automotive Parts Data SaaS,110,security@partly.com,Amelia Clarke,Head of Platform,outbound_list
+Omnea,https://omnea.co/,GB,AI Procurement Orchestration,85,ops@omnea.co,Daniel Hughes,CTO & Co-Founder,inbound_demo
+Pigment,gopigment.com,FR,Enterprise Planning SaaS,450,security@gopigment.com,Claire Moreau,Head of Security,outbound_list
+Virtuo,https://www.govirtuo.com/,FR,Automotive Mobility SaaS,180,it@govirtuo.com,Julien Laurent,VP Technology,mobility_summit
+Mistral AI,mistral.ai,FR,Enterprise AI Models,220,trust@mistral.ai,Camille Dubois,Security Engineering Lead,enterprise_list
+Mews,https://app.mews.com/login,NL,Hospitality Cloud SaaS,950,secops@mews.com,Bram de Vries,Director of Information Security,outbound_list
+Axelera AI,axelera.ai,NL,Edge AI Hardware & Software,190,compliance@axelera.ai,Sander Bakker,VP Operations,semicon_eu
+MotorK,https://www.motork.io,NL,Automotive Dealership SaaS,400,security@motork.io,Giulia Rossi,Head of IT & Compliance,automotive_eu
+Tacto GmbH,http://tacto.ai?utm_source=linkedin,DE,Industrial Procurement SaaS,125,cto@tacto.ai,Martin Fischer,CTO,linkedin_ad
+Parloa AI,WWW.PARLOA.COM/de/,DE,Conversational AI SaaS,240,vp-sales@parloa.com,Hannah Becker,VP of Engineering,apollo_export
+Yokoy AG,https://yokoy.ai/security?ref=crunchbase,CH,FinTech Spend Management,260,finance@yokoy.ai,Marc Frei,CFO,crunchbase_sync
+Mews Systems,mews.com/,NL,Hospitality Cloud SaaS,960,cto@mews.com,Lotte Jansen,CTO,apollo_export
+Wayve Tech,https://www.wayve.ai/technology,GB,Automotive Autonomous AI,330,legal@wayve.ai,Sophie Turner,Head of Legal & Compliance,inbound_webinar
